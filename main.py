@@ -12,7 +12,8 @@ REVIEW = (
 
 
 def main() -> None:
-    assert len(REVIEW) <= 180
+    assert 1 <= len(REVIEW) <= 180
+    assert "\n" not in REVIEW
     print(REVIEW)
 
 
